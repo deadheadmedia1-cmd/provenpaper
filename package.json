@@ -1,0 +1,41 @@
+{
+  "name": "provenpaper",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "next build --webpack",
+    "build:static": "cross-env DEPLOY_TARGET=static next build --webpack",
+    "build:vps": "cross-env DEPLOY_TARGET=standalone next build --webpack",
+    "pack:vps": "node scripts/pack-vps-zip.mjs",
+    "release:vps": "npm run build:vps && npm run pack:vps",
+    "start": "next start --hostname 0.0.0.0",
+    "start:vps": "cross-env HOSTNAME=127.0.0.1 PORT=3008 NODE_ENV=production node .next/standalone/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test src/lib/booking/booking.test.ts",
+    "notifications:once": "node scripts/process-notifications.mjs"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.118.0",
+    "date-fns": "^4.4.0",
+    "date-fns-tz": "^3.2.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "resend": "^6.34.1",
+    "stripe": "^23.0.0",
+    "uuid": "^14.0.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/uuid": "^10.0.0",
+    "cross-env": "^10.1.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5.9.3"
+  }
+}

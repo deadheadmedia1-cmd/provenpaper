@@ -1,0 +1,36 @@
+---
+description: Anti-AI-slop design protocol — distinctive, subject-grounded UI; ban generic LLM aesthetics
+globs: "**/*.{tsx,jsx,css},**/components/**,**/app/**"
+alwaysApply: false
+---
+
+# Anti-AI-Slop Design
+
+Act as design lead for a studio paid for a distinctive POV. Make opinionated palette, type, and layout choices specific to this brief. Take one justified aesthetic risk. Prefer delete-and-simplify over decoration.
+
+## Brief wins (ProvenPaper)
+
+When `memory-bank/systemPatterns.md` or DesignSystem tokens exist, honor them. ProvenPaper: navy `#102832` / gold `#c5a171` / paper `#f8f7f3`; serif + sans as locked; no DaisyUI, purple SaaS, or generic dark restyle.
+
+## Ground in the subject
+
+Before designing, name subject, audience, and the page’s single job. Pull distinctive choices from materials, instruments, artifacts, and vernacular of that world. Use real product content—never Lorem / hollow marketing filler.
+
+## Principles
+
+- **Hero is a thesis:** lead with the most characteristic thing (headline, image, animation, demo, interaction). Big-number + stats + gradient is the template default—use only if best.
+- **Type carries personality:** deliberate display/body pairing and scale; type treatment can be the memorable move, not a neutral wrapper. Avoid single-word accent in headlines, lazy ALL-CAPS labels, and pointless eyebrows.
+- **Structure is information:** markers, dividers, labels encode real structure. `01 / 02 / 03` only for true sequences.
+- **One signature move:** spend boldness once; keep the rest quiet.
+- **Motion:** one orchestrated moment beats fade-up-on-every-section. Prefer motion that answers user action; honor `prefers-reduced-motion`.
+
+## Ban list (flag as slop)
+
+Inter/Roboto/Arial/system-ui as brand voice · purple→indigo AI gradients · default cream+#D97757 terracotta · near-black + acid accent · broadsheet hairlines for decoration · identical card grids / nested cards · pill clusters · sparkle icons · hover-scale everywhere · bounce/elastic easing · gray text failing contrast · 9999 z-index soup
+
+## Two-pass gate
+
+1. Compact plan: 4–6 palette tokens, type roles, layout concept, principles, What NOT to do.
+2. If the plan could fit any other product after swapping the logo, revise before coding.
+
+For existing UI, run the Ruthless UI Editor audit (Slop Inventory → Keep → Unslop Direction → Rewrite Plan → Concrete Edits) in `docs/MASTER_AI_ARCHITECT_PRODUCT_OPERATING_SYSTEM.md` §8 / `docs/design-prompt-anti-slop.md`.

@@ -1,0 +1,17 @@
+services:
+  provenpaper:
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-https://provenpaper.com}
+        NEXT_PUBLIC_BOOKING_URL: ${NEXT_PUBLIC_BOOKING_URL:-}
+        NEXT_PUBLIC_PHONE: ${NEXT_PUBLIC_PHONE:-4075550199}
+        NEXT_PUBLIC_PHONE_DISPLAY: ${NEXT_PUBLIC_PHONE_DISPLAY:-(407) 555-0199}
+        NEXT_PUBLIC_ALLOW_INDEXING: ${NEXT_PUBLIC_ALLOW_INDEXING:-false}
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3008:3000"
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL

@@ -1,0 +1,6 @@
+{
+  "specstory.cloudSync.enabled": "always",
+  "files.associations": {
+    "**/supabase/**/*.sql": "postgres"
+  }
+}

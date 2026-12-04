@@ -1,0 +1,27 @@
+---
+description: Load and maintain ProvenPaper memory bank across sessions
+alwaysApply: true
+---
+
+# Memory Bank
+
+Before meaningful work, read `memory-bank/` (at least `activeContext.md`, `progress.md`, and the file most relevant to the task).
+
+After completing a milestone, fixing a durable bug, or changing a product/tech decision, update the affected memory-bank files so the next session stays accurate.
+
+## Files
+
+- `memory-bank/projectbrief.md` — mission and scope
+- `memory-bank/productContext.md` — product rules and flows
+- `memory-bank/systemPatterns.md` — architecture and design tokens
+- `memory-bank/techContext.md` — stack and paths
+- `memory-bank/activeContext.md` — current focus
+- `memory-bank/progress.md` — checklist status
+
+## Project invariants (do not violate)
+
+- Preserve approved navy/gold/paper design; no DaisyUI/dark generic restyle
+- Handoff v1.2 is authority; RON gated; Stripe live charging off until approved
+- PM2 + Nginx on port 3008 is primary deploy path
+- Never put secrets in `NEXT_PUBLIC_*`
+- Never label holds/requests as confirmed appointments
